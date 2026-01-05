@@ -1,0 +1,11 @@
+mlflow==2.19.0
+scikit-learn
+pandas
+numpy
+scipy
+joblib
+dagshub
+matplotlib
+fastapi
+uvicorn
+prometheus-client
